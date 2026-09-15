@@ -1,4 +1,4 @@
-# 天启至数 Apocdata — A股数据服务 (Apocdata A-Share Data Skill)
+# 天启至数 ApocData — A股数据服务 (ApocData A-Share Data Skill)
 
 <p align="center">
   <b>English</b> |
@@ -53,7 +53,7 @@ curl -s "https://www.apocdata.com/api/blade-dataplatform/open/data/quote?symbol=
 
 ## Announcement Parsing — from PDF to structured data
 
-Conventional data sources hand you the raw announcement text and leave the reading and parsing to you. Apocdata returns the parsed, structured result, ready for an AI agent to consume.
+Conventional data sources hand you the raw announcement text and leave the reading and parsing to you. ApocData returns the parsed, structured result, ready for an AI agent to consume.
 
 Every announcement carries:
 
@@ -70,9 +70,9 @@ Covers all-market announcements, including Stock Connect constituents, ST and de
 
 ---
 
-## Why Apocdata?
+## Why ApocData?
 
-| | **Apocdata** | 数据源A | 数据源B | 数据源C |
+| | **ApocData** | 数据源A | 数据源B | 数据源C |
 |---|---|---|---|---|
 | Announcement parsing | **Structured + AI summary + sentiment** | Raw text | Raw text | Raw text |
 | Access | **Free tier, no registration** | Paid token | Python env + install | Application approval |
@@ -106,7 +106,7 @@ Covers all-market announcements, including Stock Connect constituents, ST and de
 ## Table of Contents
 
 - [Announcement Parsing](#announcement-parsing--from-pdf-to-structured-data)
-- [Why Apocdata?](#why-apocdata)
+- [Why ApocData?](#why-apocdata)
 - [Core Capabilities](#core-capabilities)
 - [Overview](#overview)
 - [Use Cases](#use-cases)
@@ -122,7 +122,7 @@ Covers all-market announcements, including Stock Connect constituents, ST and de
 
 ## Overview
 
-Apocdata is the A-share announcements and data layer built for AI: parsed,
+ApocData is the A-share announcements and data layer built for AI: parsed,
 structured, traceable. Announcement parsing is the core — every announcement
 becomes structured data an agent can reason over directly — and around it sits
 full-dimension coverage of quotes, financials, capital flows, dragon-tiger
@@ -148,7 +148,7 @@ quantitative research, investment content, and institutional applications.
 
 **Platform URL:** <https://www.apocdata.com>
 
-The data service platform is the unified entry point for Apocdata. It provides:
+The data service platform is the unified entry point for ApocData. It provides:
 
 - **Open API (free tier)** — This is what the Skill connects to. A free trial
   quota is callable straight away, ideal for quick validation and lightweight usage.
@@ -276,7 +276,7 @@ curl -s "$BASE/profile/full?symbol=688017"
 
 ## Editions & Capabilities
 
-Apocdata is organized into four editions to match different use cases.
+ApocData is organized into four editions to match different use cases.
 All editions share the same API contract; capabilities are filtered by
 edition whitelist. **This Skill defaults to the free-tier open endpoints.
 Register to unlock higher quotas and more data capabilities.**
@@ -327,7 +327,7 @@ Full 45-endpoint coverage is validated via the scenario quick-reference table in
 - Free tier: callable without registration, suited to quick validation and light usage
 - Registered users: higher quotas and more data capabilities (see the platform editions page)
 - All endpoints are **read-only**
-- Data source: Apocdata Cloud (天启云), synced with A-share market data
+- Data source: ApocData Cloud (天启云), synced with A-share market data
 - Free tier quotes have a ~15-minute delay (see `delayed_minutes` in response)
 - Announcements: T+0 at 08:00; Northbound capital: 20:00
 - This Skill is for **research assistance only** — not investment advice

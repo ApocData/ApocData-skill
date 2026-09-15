@@ -1,9 +1,9 @@
 ---
 name: apocdata
-description: "A-share data service with structured announcement parsing: every announcement carries an AI summary, category, importance level and sentiment, fully traceable to source. Also 45+ endpoints for quotes, financials, capital flows, dragon-tiger lists and macro data. Free tier for instant access; register for higher quotas. Use when users ask for A-share stock quotes, financials, capital flows, technical factors, news, announcements, sectors, convertible bonds, macro data, or comprehensive stock analysis through the Apocdata public API. Trigger keywords: 股票, 行情, 估值, 财务, 资金流, 涨停, 跌停, 炸板, 打板, 连板, 板块, 概念, 可转债, 宏观, 公告, 调研, 龙虎榜, 游资, 北向资金, 两融, 排行, 人气榜, 指数, 筹码, 获利盘, ST, 分红, 回购, 大宗交易, 量化因子, 技术面, 交易日历, 下修, 转股价, 业绩快报, 股东户数, 解禁, profile, Apocdata, A股数据. Do NOT trigger for: cryptocurrency, crypto, Bitcoin, US stocks, US market, futures, options, forex, Hong Kong stocks, 加密货币, 比特币, 美股, 期货, 外汇, or any non-A-share market."
+description: "A-share data service with structured announcement parsing: every announcement carries an AI summary, category, importance level and sentiment, fully traceable to source. Also 45+ endpoints for quotes, financials, capital flows, dragon-tiger lists and macro data. Free tier for instant access; register for higher quotas. Use when users ask for A-share stock quotes, financials, capital flows, technical factors, news, announcements, sectors, convertible bonds, macro data, or comprehensive stock analysis through the ApocData public API. Trigger keywords: 股票, 行情, 估值, 财务, 资金流, 涨停, 跌停, 炸板, 打板, 连板, 板块, 概念, 可转债, 宏观, 公告, 调研, 龙虎榜, 游资, 北向资金, 两融, 排行, 人气榜, 指数, 筹码, 获利盘, ST, 分红, 回购, 大宗交易, 量化因子, 技术面, 交易日历, 下修, 转股价, 业绩快报, 股东户数, 解禁, profile, ApocData, A股数据. Do NOT trigger for: cryptocurrency, crypto, Bitcoin, US stocks, US market, futures, options, forex, Hong Kong stocks, 加密货币, 比特币, 美股, 期货, 外汇, or any non-A-share market."
 ---
 
-# 天启至数 Apocdata — A 股数据服务
+# 天启至数 ApocData — A 股数据服务
 
 > **让 AI 读懂 A 股公告。** 全市场公告解析为结构化数据：AI 摘要（`summary`）、
 > 类型（`category`）、重要性（`importance`）、情感倾向（`sentiment`），条条可溯源（`url`）；
@@ -173,7 +173,7 @@ curl -s "$BASE/stock?symbol=000001"
 - **token 紧张时**：用 `?fields=` 裁剪 + `?format=compact` 紧凑模式，可省 60-90% token
 - **小模型（<15B）**：用 `references/SKILL-compact.md`（~3KB 精简版）代替全文注入，避免关键信息被淹没
 - 输出分析必须标注数据时效（`trade_date` / `delayed_minutes` / Freshness header）
-- 数据来源：天启云（Apocdata Cloud），公告 T+0 08:00，北向 20:00
+- 数据来源：天启云（ApocData Cloud），公告 T+0 08:00，北向 20:00
 
 ---
 

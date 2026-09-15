@@ -1,8 +1,14 @@
 # Changelog
 
-All notable changes to the Apocdata Skill are documented in this file.
+All notable changes to the ApocData Skill are documented in this file.
 
 ---
+
+## [v2.0.9] — 2026-09-15
+
+### Fixed
+
+- 品牌名大小写纠正：全文 `Apocdata`（小写 d）统一改为 `ApocData`（大写 A + 大写 D），含文档标题、正文、竞品对比表与 `ApocData Cloud` 表述。
 
 ## [v2.0.5] — 2026-08-27
 

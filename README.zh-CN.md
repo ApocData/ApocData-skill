@@ -1,4 +1,4 @@
-# 天启至数 Apocdata — A股数据服务
+# 天启至数 ApocData — A股数据服务
 
 > ## 让 AI 读懂 A 股公告
 >
@@ -59,7 +59,7 @@ curl -s "https://www.apocdata.com/api/blade-dataplatform/open/data/quote?symbol=
 
 ## 公告解析 —— 从 PDF 到结构化数据
 
-传统数据源提供公告原文，需自行阅读与解析；天启至数 Apocdata 输出解析后的结构化数据，AI 可直接使用。
+传统数据源提供公告原文，需自行阅读与解析；天启至数 ApocData 输出解析后的结构化数据，AI 可直接使用。
 
 每份公告包含：
 
@@ -76,9 +76,9 @@ curl -s "https://www.apocdata.com/api/blade-dataplatform/open/data/quote?symbol=
 
 ---
 
-## 为什么选择天启至数 Apocdata
+## 为什么选择天启至数 ApocData
 
-| | **天启至数 Apocdata** | 数据源A | 数据源B | 数据源C |
+| | **天启至数 ApocData** | 数据源A | 数据源B | 数据源C |
 |---|---|---|---|---|
 | 公告解析 | **结构化 + AI 摘要 + 情感倾向** | 原始文本 | 原始文本 | 原始文本 |
 | 接入门槛 | **免费体验额度，无需注册** | 需付费 token | 需 Python 环境 | 需申请审批 |
@@ -118,7 +118,7 @@ curl -s "https://www.apocdata.com/api/blade-dataplatform/open/data/quote?symbol=
 ## 目录
 
 - [公告解析](#公告解析--从-pdf-到结构化数据)
-- [为什么选择天启至数 Apocdata](#为什么选择天启至数-apocdata)
+- [为什么选择天启至数 ApocData](#为什么选择天启至数-apocdata)
 - [核心能力](#核心能力)
 - [AI 使用场景](#ai-使用场景)
 - [产品简介](#产品简介)
@@ -134,7 +134,7 @@ curl -s "https://www.apocdata.com/api/blade-dataplatform/open/data/quote?symbol=
 
 ## 产品简介
 
-天启至数 Apocdata 是为 AI 而生的 A 股公告与基本面数据库：解析过 · 结构化 · 可溯源。
+天启至数 ApocData 是为 AI 而生的 A 股公告与基本面数据库：解析过 · 结构化 · 可溯源。
 以公告解析为核心 —— 每份公告都变成 AI 可直接推理的结构化数据 —— 并围绕其提供
 行情、财务、资金流、龙虎榜、量化因子、宏观经济等全维度数据接口，
 面向 AI Agent、量化研究、投研内容与机构应用。
@@ -145,7 +145,7 @@ curl -s "https://www.apocdata.com/api/blade-dataplatform/open/data/quote?symbol=
 
 **平台网址：** <https://www.apocdata.com>
 
-数据服务平台是天启至数 Apocdata 的统一入口，提供：
+数据服务平台是天启至数 ApocData 的统一入口，提供：
 
 - **免费体验额度开放接口** —— 本 Skill 对接的就是这一组接口，无需注册即可调用，
   适合快速验证与轻量使用。
@@ -340,7 +340,7 @@ curl -s "$BASE/daily?symbol=688017&limit=30" # 近期走势
 
 ## 版本与能力
 
-天启至数 Apocdata 按使用场景分为四档版本，所有版本共用同一套 API 契约，能力按版本白名单返回。
+天启至数 ApocData 按使用场景分为四档版本，所有版本共用同一套 API 契约，能力按版本白名单返回。
 **本 Skill 默认对接免费体验额度开放接口；注册解锁更高额度与更多数据能力。**
 
 ### 版本一览
