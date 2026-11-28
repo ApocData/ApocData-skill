@@ -1,5 +1,9 @@
 # 天启至数 ApocData — A股数据服务 (ApocData A-Share Data Skill)
 
+<!-- yarkr:badges:start -->
+[![Indexed on Yarkr](https://api.yarkr.com/functions/v1/api/api/v1/badges/repos/ApocData/ApocData-skill/version.svg)](https://yarkr.com/arks/apocdata/apocdata-skill)
+<!-- yarkr:badges:end -->
+
 <p align="center">
   <b>English</b> |
   <a href="./README.zh-CN.md">简体中文</a>
@@ -200,6 +204,38 @@ curl -sL https://gitee.com/apocdata/ApocData-skill/raw/main/scripts/install.sh |
 ```
 
 ---
+
+<!-- yarkr:install:start -->
+## Install with Yarkr
+
+This repo is indexed on [Yarkr](https://yarkr.com/arks/apocdata/apocdata-skill) as the ark [apocdata/apocdata-skill](https://yarkr.com/arks/apocdata/apocdata-skill), so its skills install into Claude Code, Codex, Cursor and other agent harnesses with one command.
+
+### CLI
+
+Install the whole ark, which Yarkr keeps equal to this repo:
+
+```bash
+npx yarkr-cli sync apocdata/apocdata-skill
+```
+
+Or add individual skills:
+
+```bash
+npx yarkr-cli add skill:apocdata/apocdata-skill/apocdata
+```
+
+No Node.js? `curl -fsSL https://yarkr.com/install.sh | sh` (macOS, Linux) or `irm https://yarkr.com/install.ps1 | iex` (Windows PowerShell) installs `yarkr` as a standalone binary; then type `yarkr` in place of `npx yarkr-cli`.
+
+### MCP
+
+Connect your agent to the ark over MCP:
+
+```bash
+npx yarkr-cli mcp add apocdata/apocdata-skill
+```
+
+Or point any MCP client at `https://api.yarkr.com/functions/v1/api/mcp/o/apocdata/apocdata-skill`.
+<!-- yarkr:install:end -->
 
 ## Project Structure
 
